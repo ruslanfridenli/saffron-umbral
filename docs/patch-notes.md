@@ -1,2 +1,3 @@
 # patch notes
 - patch 1 — saffron umbral — pixel invaders
+- patch 2 — saffron umbral — pixel invaders
