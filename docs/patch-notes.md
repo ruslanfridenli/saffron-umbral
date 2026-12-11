@@ -114,3 +114,4 @@
 - patch 56 — saffron umbral — pixel invaders
 - patch 57 — saffron umbral — pixel invaders
 - patch 58 — saffron umbral — pixel invaders
+- patch 59 — saffron umbral — pixel invaders
