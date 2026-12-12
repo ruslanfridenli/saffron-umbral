@@ -142,3 +142,4 @@
 - patch 23 — saffron umbral — pixel invaders
 - patch 24 — saffron umbral — pixel invaders
 - patch 25 — saffron umbral — pixel invaders
+- patch 26 — saffron umbral — pixel invaders
