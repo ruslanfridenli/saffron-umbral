@@ -148,3 +148,4 @@
 - patch 29 — saffron umbral — pixel invaders
 - patch 30 — saffron umbral — pixel invaders
 - patch 31 — saffron umbral — pixel invaders
+- patch 32 — saffron umbral — pixel invaders
